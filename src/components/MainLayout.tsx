@@ -121,13 +121,17 @@ export default function MainLayout() {
         className="absolute top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-10 border-b border-[#c5a882]/25 bg-[#f4ecd8]/95 backdrop-blur-sm"
         style={{ height: HEADER_H }}
       >
-        {/* Left: wordmark */}
-        <div className="flex items-center gap-2.5">
+        {/* Left: wordmark — click to go home */}
+        <button
+          onClick={() => goToChapter(0)}
+          className="flex items-center gap-2.5 hover:opacity-70 transition-opacity"
+          title="Back to Introduction"
+        >
           <BookOpen size={18} className="text-burgundy" strokeWidth={1.5} />
           <span className="font-serif text-burgundy font-semibold text-base hidden sm:block tracking-wide">
             Asish Pathikayala
           </span>
-        </div>
+        </button>
 
         {/* Centre: chapter indicator */}
         <div className="absolute left-1/2 -translate-x-1/2 text-center hidden md:flex flex-col items-center leading-none">

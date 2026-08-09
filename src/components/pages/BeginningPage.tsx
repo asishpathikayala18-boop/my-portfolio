@@ -1,6 +1,6 @@
 const timeline = [
-  { year: '2021', title: 'Entered Computer Science', desc: 'Began my B.Tech in Computer Science Engineering, sparking a deep curiosity for logic, systems, and problem solving.' },
-  { year: '2022', title: 'First Lines of Code', desc: 'Discovered programming through Python and C++. The feeling of a program working for the first time was unforgettable.' },
+  { year: '2022', title: 'Entered Computer Science', desc: 'Began my B.Tech in Computer Science Engineering, sparking a deep curiosity for logic, systems, and problem solving.' },
+  { year: '2022', title: 'First Lines of Code', desc: 'Discovered programming through Python and C. The feeling of a program working for the first time was unforgettable.' },
   { year: '2022', title: 'Web Development Begins', desc: 'Fell in love with building interfaces. HTML, CSS, and JavaScript became my second language.' },
   { year: '2023', title: 'Building Real Projects', desc: 'Moved beyond tutorials. Started building complete, functional applications that solved real problems.' },
   { year: '2023', title: 'Exploring AI & Data', desc: 'Integrated machine learning models and financial data APIs into projects, unlocking a new dimension of software.' },

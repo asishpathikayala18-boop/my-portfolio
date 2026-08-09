@@ -1,11 +1,11 @@
 import { useState } from 'react';
 
 const skills = [
-  { cat: 'Programming',     items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'C++'] },
-  { cat: 'Frontend',        items: ['React', 'HTML5', 'CSS3', 'Tailwind CSS', 'Framer Motion'] },
-  { cat: 'Backend',         items: ['Node.js', 'Express', 'Django', 'Flask'] },
-  { cat: 'Database',        items: ['MongoDB', 'PostgreSQL', 'MySQL', 'Firebase'] },
-  { cat: 'AI & Analytics',  items: ['Machine Learning', 'Data Analysis', 'OpenAI APIs', 'Pandas'] },
+  { cat: 'Programming',     items: ['Python', 'JavaScript'] },
+  { cat: 'Frontend',        items: ['React', 'HTML5', 'CSS3'] },
+  { cat: 'Backend',         items: ['Node.js', 'Express'] },
+  { cat: 'Database',        items: ['MongoDB', 'MySQL'] },
+  { cat: 'AI & Analytics',  items: ['Machine Learning', 'Data Analysis', 'OpenAI APIs'] },
   { cat: 'Tools & Cloud',   items: ['Git', 'Docker', 'AWS', 'Vercel', 'Render'] },
 ];
 

@@ -28,7 +28,7 @@ export default function HeroPage({ goToChapter }: Props) {
           The Story of a CSE Graduate
         </p>
         <p className="font-sans font-semibold uppercase tracking-widest" style={{ fontSize: 'clamp(0.6rem, 1vw, 0.75rem)', color: 'rgba(54,69,79,0.55)' }}>
-          Computer Science Engineer · Developer · Builder
+          Computer Science Engineer · Developer · Creator
         </p>
       </div>
 
