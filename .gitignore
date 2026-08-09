@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# Root-level projects folder (duplicate of public/projects)
+/projects/
+
+# Heavy binary files — not needed in the repo
+*.pptx
+*.pdf
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

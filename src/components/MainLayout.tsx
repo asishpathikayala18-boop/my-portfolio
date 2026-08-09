@@ -10,10 +10,12 @@ import BehindTheWorkPage from './pages/BehindTheWorkPage';
 import AshKaraPage       from './pages/AshKaraPage';
 import WhatsNextPage     from './pages/WhatsNextPage';
 import ContactPage       from './pages/ContactPage';
+import ChapterIndexPage  from './pages/ChapterIndexPage';
 
 // ─── Chapter registry ──────────────────────────────────────────────────────────
 export const CHAPTERS = [
   { id: 'hero',    number: null, title: 'Introduction',     subtitle: 'Asish Pathikayala',        component: HeroPage },
+  { id: 'index',   number: null, title: 'Chapters',         subtitle: 'Table of Contents',        component: ChapterIndexPage },
   { id: 'begin',   number: '01', title: 'My Beginning',     subtitle: 'Education & Journey',      component: BeginningPage },
   { id: 'learned', number: '02', title: 'What I Learned',   subtitle: 'Skills & Certifications',  component: WhatILearnedPage },
   { id: 'built',   number: '03', title: 'What I Built',     subtitle: 'Projects',                 component: WhatIBuiltPage },
