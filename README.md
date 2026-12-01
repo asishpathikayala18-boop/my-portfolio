@@ -1,18 +1,16 @@
-# Asish Pathikayala — Personal Portfolio
+Asish Pathikayala — Personal Portfolio
 
-> *"Some things are built. Some things are discovered. This is where mine began."*
+"Some things are built. Some things are discovered. This is where mine began."
 
 A premium editorial portfolio built as an interactive storytelling experience — designed to feel like turning the pages of a personal book, not scrolling through a conventional webpage.
 
----
 
-## Live Demo
+ Live Demo
+https://my-portfolio-dqt8.onrender.com/
 
-🔗 **[Coming Soon — Deploy via Vercel/Render]**
 
----
 
-## Preview
+ Preview
 
 The portfolio opens with a physical hardcover book animation, then guides the visitor through a structured chapter-by-chapter journey:
 
@@ -28,9 +26,9 @@ The portfolio opens with a physical hardcover book animation, then guides the vi
 | 06 | What's Next | Future goals |
 | 07 | Let's Connect | Contact |
 
----
 
-## Tech Stack
+
+ Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -44,26 +42,26 @@ The portfolio opens with a physical hardcover book animation, then guides the vi
 
 ---
 
-## Features
+ Features
 
-- 📖 **Book Opening Animation** — Realistic hardcover open on first visit
-- 📑 **Chapter Navigation** — Wheel scroll, keyboard arrows, dot tracker, and Contents overlay all navigate between chapters
-- ⌨️ **Full Keyboard Support** — `↑` `↓` `PgUp` `PgDn` `Home` `End` `Esc`
-- 🖼️ **Project Gallery** — User & Admin screenshot galleries for Financial Intelligence System
-- 📄 **Case Studies** — Linked markdown case study documents for each project
-- 🔗 **Live Project Links** — Direct links to deployed projects
-- 📱 **Responsive** — Works on desktop, tablet, and mobile
-- 🏠 **Home Button** — Click the wordmark at any point to return to Introduction
+- "Book Opening Animation" : Realistic hardcover open on first visit
+- "Chapter Navigation"     : Wheel scroll, keyboard arrows, dot tracker, and Contents overlay all navigate between chapters
+- "Full Keyboard Support"  :`↑` `↓` `PgUp` `PgDn` `Home` `End` `Esc`
+- "Project Gallery"        : User & Admin screenshot galleries for Financial Intelligence System
+- "Case Studies"           : Linked markdown case study documents for each project
+- "Live Project Links"     : Direct links to deployed projects
+- "Responsive"             : Works on desktop, tablet, and mobile
+- "Home Button"            : Click the wordmark at any point to return to Introduction
 
----
 
-## Getting Started
 
-### Prerequisites
+# Getting Started
+
+# Prerequisites
 - Node.js 18+
 - npm
 
-### Installation
+# Installation
 
 ```bash
 # Clone the repository
@@ -81,7 +79,7 @@ npm run dev
 
 Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-### Build for Production
+# Build for Production
 
 ```bash
 npm run build
@@ -117,32 +115,30 @@ public/
 
 ---
 
-## Projects Featured
+# Projects Featured
 
-### Financial Intelligence System
+#Financial Intelligence System
 An AI-powered personal finance platform with real-time analytics, a financial chatbot, loan & EMI calculators, and a full admin management panel.
 
-- 🔗 **Live:** [financial-intelligence-system-with.onrender.com](https://financial-intelligence-system-with.onrender.com)
+- **Live:** [financial-intelligence-system-with.onrender.com](https://financial-intelligence-system-with.onrender.com)
 - Stack: React · Python · MongoDB · OpenAI API · Render
 
-### AI Resume Analyzer
+# AI Resume Analyzer
 An NLP-powered tool that scores resumes against job descriptions, delivers ATS compatibility analysis, and provides actionable improvement suggestions.
 
 - Stack: React · Node.js · OpenAI · NLP
 
-### AshKara Technologies
+# AshKara Technologies
 A software venture focused on delivering AI-driven tools and web applications that bridge complex technology with everyday human needs.
 
 ---
 
 ## Contact
 
-| | |
-|---|---|
-| 📧 Email | [asishpathikayala18@gmail.com](mailto:asishpathikayala18@gmail.com) |
-| 💼 LinkedIn | [linkedin.com/in/asishpathikayala](https://www.linkedin.com/in/asishpathikayala) |
-| 🐙 GitHub | [github.com/asishpathikayala18-boop](https://github.com/asishpathikayala18-boop) |
-| 📱 Phone | +91 8367666773 |
+ Email     : [asishpathikayala18@gmail.com](mailto:asishpathikayala18@gmail.com) 
+ LinkedIn  : [linkedin.com/in/asishpathikayala](https://www.linkedin.com/in/asishpathikayala) 
+ GitHub    : [github.com/asishpathikayala18-boop](https://github.com/asishpathikayala18-boop) 
+ Phone     : +91 8367666773 
 
 ---
 
