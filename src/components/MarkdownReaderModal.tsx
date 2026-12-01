@@ -60,6 +60,7 @@ export default function MarkdownReaderModal({ title, filePath, onClose }: Markdo
 
   return createPortal(
     <div
+      data-portfolio-modal="true"
       className="fixed inset-0 z-[210] overflow-y-auto flex items-start justify-center p-4 sm:p-8"
       style={{ background: 'rgba(22,18,15,0.88)', backdropFilter: 'blur(4px)' }}
       onClick={onClose}

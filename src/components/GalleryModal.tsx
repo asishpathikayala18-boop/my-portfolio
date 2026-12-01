@@ -35,7 +35,7 @@ export default function GalleryModal({ title, subtitle, images, adminImages = []
   const activeList = tab === 'primary' ? images : adminImages;
 
   return createPortal(
-    <div className="fixed inset-0 z-[200] overflow-y-auto" style={{ background: 'rgba(22,18,15,0.97)' }}>
+    <div data-portfolio-modal="true" className="fixed inset-0 z-[200] overflow-y-auto" style={{ background: 'rgba(22,18,15,0.97)' }}>
       <div
         className="sticky top-0 z-10 flex items-center justify-between px-6 py-4"
         style={{ background: 'rgba(22,18,15,0.98)', borderBottom: '1px solid rgba(255,255,255,0.08)' }}

@@ -43,8 +43,11 @@ export default function MainLayout() {
   const [direction,    setDirection]    = useState(1);
   const [isNavOpen,    setIsNavOpen]    = useState(false);
 
-  const isLocked  = useRef(false);
-  const scrollRef = useRef<HTMLDivElement>(null);
+  const isLocked             = useRef(false);
+  const scrollRef            = useRef<HTMLDivElement>(null);
+  const lastInternalScrollAt = useRef(0);
+  const lastWheelAt          = useRef(0);
+  const gestureStartedInside = useRef(false);
 
   // ── Navigation ──────────────────────────────────────────────────────────────
   const goToChapter = useCallback((index: number) => {
@@ -56,6 +59,8 @@ export default function MainLayout() {
     setIsNavOpen(false);
 
     isLocked.current = true;
+    lastInternalScrollAt.current = 0;
+    gestureStartedInside.current = false;
     setTimeout(() => { isLocked.current = false; }, LOCK_MS);
 
     // reset internal scroll after transition
@@ -66,15 +71,35 @@ export default function MainLayout() {
   useEffect(() => {
     const onWheel = (e: WheelEvent) => {
       if (isLocked.current || isNavOpen) return;
+      if (document.querySelector('[data-portfolio-modal="true"]')) return;
       if (Math.abs(e.deltaY) < 15) return; // ignore tiny trackpad drift
 
-      // Let content scroll internally first; only snap at boundaries
+      const now = Date.now();
+      const isSameWheelStream = now - lastWheelAt.current < 400;
+      lastWheelAt.current = now;
+      if (!isSameWheelStream) {
+        gestureStartedInside.current = false;
+      }
+
+      // Let content scroll internally first; pause at edges before snapping
       const el = scrollRef.current;
       if (el) {
-        const atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 4;
-        const atTop    = el.scrollTop <= 4;
-        if (e.deltaY > 0 && !atBottom) return;
-        if (e.deltaY < 0 && !atTop)    return;
+        const canScroll = el.scrollHeight > el.clientHeight + 2;
+        const atBottom  = el.scrollTop + el.clientHeight >= el.scrollHeight - 2;
+        const atTop     = el.scrollTop <= 2;
+
+        if (canScroll) {
+          if ((e.deltaY > 0 && !atBottom) || (e.deltaY < 0 && !atTop)) {
+            lastInternalScrollAt.current = now;
+            gestureStartedInside.current = true;
+            return;
+          }
+
+          // Ignore momentum tail / immediate overscroll right after reaching top or bottom
+          if (gestureStartedInside.current || now - lastInternalScrollAt.current < 750) {
+            return;
+          }
+        }
       }
 
       e.preventDefault();
@@ -88,6 +113,7 @@ export default function MainLayout() {
   // ── Keyboard ────────────────────────────────────────────────────────────────
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (document.querySelector('[data-portfolio-modal="true"]')) return;
       const tag = (e.target as HTMLElement)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA') return;
 
@@ -235,6 +261,9 @@ export default function MainLayout() {
             {/* Scrollable content */}
             <div
               ref={scrollRef}
+              onScroll={() => {
+                if (!isLocked.current) lastInternalScrollAt.current = Date.now();
+              }}
               className="flex-1 overflow-y-auto overflow-x-hidden"
             >
               <div className="max-w-5xl mx-auto px-6 md:px-12 py-8 pb-12">
