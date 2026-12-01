@@ -1,3 +1,6 @@
+import { useState } from 'react';
+import MarkdownReaderModal from '../MarkdownReaderModal';
+
 const caseStudies = [
   {
     project: 'Financial Intelligence System',
@@ -6,6 +9,14 @@ const caseStudies = [
     sections: ['Overview', 'Problem Statement', 'Solution', 'Architecture', 'Key Features', 'Screenshots', 'Challenges', 'Learnings'],
     stack: ['React', 'Python/Flask', 'MongoDB', 'OpenAI API', 'Render'],
     impact: ['Dual-role system (User + Admin)', 'AI-driven financial chatbot', 'Real-time transaction monitoring'],
+  },
+  {
+    project: 'AshKara Technologies',
+    file: '/projects/ashkara technologies/case_study.md',
+    overview: 'A full-stack startup business platform featuring a public project vault across 12 engineering domains, client inquiry workflows, and an authenticated React + Node.js + MongoDB admin control center.',
+    sections: ['Overview', 'Tech Stack', 'Public Portal', 'Admin Dashboard', 'Backend Security', 'Challenges', 'Impact'],
+    stack: ['React 19', 'TypeScript', 'Node.js/Express', 'MongoDB', 'Vercel'],
+    impact: ['150+ searchable project blueprints', 'JWT + RBAC Admin Control Center', 'Live consultation & inquiry pipeline'],
   },
   {
     project: 'AI Resume Analyzer',
@@ -20,6 +31,8 @@ const caseStudies = [
 interface Props { goToChapter?: (i: number) => void; }
 
 export default function BehindTheWorkPage({ goToChapter: _ }: Props) {
+  const [activeDoc, setActiveDoc] = useState<null | { title: string; filePath: string }>(null);
+
   return (
     <div className="animate-fade-up">
       <p className="font-serif italic mb-10" style={{ fontSize: 'clamp(0.95rem, 1.8vw, 1.25rem)', color: '#8c7a5f' }}>
@@ -29,8 +42,10 @@ export default function BehindTheWorkPage({ goToChapter: _ }: Props) {
       <div className="flex flex-col gap-10">
         {caseStudies.map((cs, i) => (
           <div key={i} className="animate-fade-up" style={{ animationDelay: `${i * 0.12}s` }}>
-            <div className="flex flex-col md:flex-row gap-6 p-6 rounded-md"
-                 style={{ background: 'rgba(244,236,216,0.5)', border: '1px solid rgba(197,168,130,0.2)' }}>
+            <div
+              className="flex flex-col md:flex-row gap-6 p-6 rounded-md"
+              style={{ background: 'rgba(244,236,216,0.5)', border: '1px solid rgba(197,168,130,0.2)' }}
+            >
               {/* Left: info */}
               <div className="flex-1">
                 <h3 className="font-serif font-bold mb-3" style={{ fontSize: 'clamp(1.1rem, 2vw, 1.4rem)', color: '#800020' }}>
@@ -59,10 +74,12 @@ export default function BehindTheWorkPage({ goToChapter: _ }: Props) {
                   ))}
                 </div>
 
-                <a href={cs.file} target="_blank" rel="noreferrer"
-                   style={{ fontFamily: 'Inter', fontSize: 11, fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', padding: '10px 22px', background: '#3a2a22', color: '#f4ecd8', borderRadius: 2, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-                  Read Full Case Study ↗
-                </a>
+                <button
+                  onClick={() => setActiveDoc({ title: `${cs.project} — Case Study`, filePath: cs.file })}
+                  style={{ fontFamily: 'Inter', fontSize: 11, fontWeight: 700, letterSpacing: '0.2em', textTransform: 'uppercase', padding: '10px 22px', background: '#3a2a22', color: '#f4ecd8', borderRadius: 2, border: 'none', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: 6 }}
+                >
+                  Read Full Case Study
+                </button>
               </div>
 
               {/* Right: sections list */}
@@ -81,6 +98,12 @@ export default function BehindTheWorkPage({ goToChapter: _ }: Props) {
           </div>
         ))}
       </div>
+
+      <MarkdownReaderModal
+        title={activeDoc?.title ?? ''}
+        filePath={activeDoc?.filePath ?? null}
+        onClose={() => setActiveDoc(null)}
+      />
     </div>
   );
 }

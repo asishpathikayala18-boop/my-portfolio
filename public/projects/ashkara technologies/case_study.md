@@ -2,9 +2,9 @@
 
 ## Overview
 **Project Name:** AshKara Technologies  
-**Role:** Full-Stack Developer  
-**Timeline:** [Insert Timeframe]  
-**Objective:** Architected and developed a comprehensive corporate web platform with a public-facing site and a secure, feature-rich admin dashboard to manage business operations, client inquiries, and portfolio showcases.
+**Role:** Founder & Full-Stack Developer  
+**Live Platform:** [https://ashkara-technologies.vercel.app](https://ashkara-technologies.vercel.app)  
+**Objective:** Architected and launched a full-stack engineering project & solutions platform featuring a searchable 150+ project catalog across 12 domains, interactive project blueprints, client consultation workflows, and an authenticated admin control center.
 
 ## Tech Stack
 - **Frontend:** React 19, Vite, TypeScript, Tailwind CSS, React Router, React Query, Framer Motion, Chart.js/Recharts.

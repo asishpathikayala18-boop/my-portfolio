@@ -117,19 +117,34 @@ public/
 
 # Projects Featured
 
-#Financial Intelligence System
+### Financial Intelligence System
 An AI-powered personal finance platform with real-time analytics, a financial chatbot, loan & EMI calculators, and a full admin management panel.
 
 - **Live:** [financial-intelligence-system-with.onrender.com](https://financial-intelligence-system-with.onrender.com)
 - Stack: React · Python · MongoDB · OpenAI API · Render
 
-# AI Resume Analyzer
+### AshKara Technologies
+A live full-stack startup business platform serving 150+ project blueprints across 12 engineering domains, complete with architecture guides, client inquiry portals, and an authenticated admin control center.
+
+- **Live:** [ashkara-technologies.vercel.app](https://ashkara-technologies.vercel.app)
+- Stack: React 19 · TypeScript · Node.js · Express · MongoDB · Vercel
+
+### Providence — Vedic Astrology & Panchangam
+A bilingual (Telugu & English) Vedic astrology, Lagna Kundali, 120-year Vimshottari Mahadasha, and interactive Telugu Panchangam web application.
+
+- **Live:** [harmonious-queijadas-eea718.netlify.app](https://harmonious-queijadas-eea718.netlify.app)
+- Stack: JavaScript · HTML5 · CSS3 · Lahiri Sidereal Engine · Netlify
+
+### AI Resume Analyzer
 An NLP-powered tool that scores resumes against job descriptions, delivers ATS compatibility analysis, and provides actionable improvement suggestions.
 
 - Stack: React · Node.js · OpenAI · NLP
 
-# AshKara Technologies
-A software venture focused on delivering AI-driven tools and web applications that bridge complex technology with everyday human needs.
+### Future of India — Resume & CV Builder
+My first frontend website built while learning HTML, CSS, and JavaScript — featuring one-time profile setup, 6 industry-specific domains, live split-screen preview, and PDF/DOCX export.
+
+- **Live:** [resume-and-cv-builder.onrender.com](https://resume-and-cv-builder.onrender.com)
+- Stack: HTML5 · CSS3 · JavaScript · LocalStorage · Render
 
 ---
 
